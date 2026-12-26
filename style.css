@@ -30,6 +30,13 @@ h1:hover{
     color: #E5BCEB;
 }
 
+p {
+    margin: 0;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+
 ul {
     display: flex;
     align-items: stretch;
@@ -59,6 +66,7 @@ p.navbar {
     cursor: pointer;
     background: #8D6A92;
     transition-duration: 150ms;
+    font-weight: normal;
 }
 
 
@@ -67,3 +75,22 @@ p.navbar:hover {
     color: black;
     font-weight: bold;
 }
+
+
+.bright_pink_box {
+    background: #E5BCEB;
+}
+
+.background_box {
+    background: rgba(61, 0, 99, 1);
+}
+
+.boxes_row {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+/*.boxes_row .background_box {*/
+/*    min-width: 0;*/
+/*}*/
