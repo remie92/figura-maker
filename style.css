@@ -69,8 +69,20 @@ p.navbar {
     font-weight: normal;
 }
 
+p.navbar_selected{
+    background-color: #E5BCEB;
+    color: black;
+    font-weight: bold;
+}
+
 
 p.navbar:hover {
+    background-color: #AB89B1;
+    color: black;
+    font-weight: bold;
+}
+
+p.navbar_selected:hover{
     background-color: #E5BCEB;
     color: black;
     font-weight: bold;
