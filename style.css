@@ -103,6 +103,33 @@ p.navbar_selected:hover{
     align-items: flex-start;
 }
 
+div.settings {
+    display: flex;
+    align-items: center; /* Vertically centers the text with the input */
+    gap: 100px;           /* Adds space between the text and the input */
+    color: white;
+    margin: 20px;
+}
+
+div.settings input {
+    height:50px;
+    font-size:14pt;
+    border: #8D6A92;
+    border-style: solid;
+    border-width: 5px;
+    background: #AB89B1;
+    transition-duration: 300ms;
+}
+
+div.settings input:focus {
+    background: #E5BCEB;
+    outline: 0;
+}
+
+div.settings_textinput {
+
+}
+
 /*.boxes_row .background_box {*/
 /*    min-width: 0;*/
 /*}*/

@@ -21,7 +21,7 @@ function setSettingsPage(global) {
     }
 }
 
-setSettingsPage(false);
+setSettingsPage(true);
 
 global_settings_button.addEventListener("click", () => {
     setSettingsPage(true);
