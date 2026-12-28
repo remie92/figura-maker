@@ -109,6 +109,11 @@ div.settings {
     gap: 100px;           /* Adds space between the text and the input */
     color: white;
     margin: 20px;
+    transition-duration: 300ms;
+}
+
+div.settings:hover {
+    background: rgb(79 3 126);
 }
 
 div.settings_textinput input {
@@ -119,7 +124,21 @@ div.settings_textinput input {
     transition-duration: 300ms;
 }
 
+div.settings_textinput textarea {
+    height:50px;
+    font-size:14pt;
+    border: 5px solid #8D6A92;
+    background: #AB89B1;
+    transition-duration: 50ms;
+}
+
 div.settings_textinput input:focus {
+    border: 5px solid #AB89B1;
+    background: #E5BCEB;
+    outline: 0;
+}
+
+div.settings_textinput textarea:focus {
     border: 5px solid #AB89B1;
     background: #E5BCEB;
     outline: 0;
@@ -129,6 +148,7 @@ div.settings_textinput input:focus {
 div.settings_checkbox input {
     zoom: 2;
 }
+
 
 /*.boxes_row .background_box {*/
 /*    min-width: 0;*/
