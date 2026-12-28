@@ -18,6 +18,8 @@ class Setting {
 settings=[]
 
 settings.push(new Setting("Avatar Name","setting_images/avatar_name.png","setting_avatar_name"))
+settings.push(new Setting("Description","setting_images/avatar_description.png","setting_description"))
+
 settings.push(new Setting("Author Name","setting_images/author_name.png","setting_author_name"))
 
 settings.push(new Setting("Cape Toggle","setting_images/avatar_cape.png","setting_cape_toggle"))

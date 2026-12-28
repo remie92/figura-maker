@@ -20,8 +20,6 @@ body {
 
 h1 {
     color: white;
-    font-family: "Pixelify Sans", sans-serif;
-    font-optical-sizing: auto;
     font-size:xxx-large;
     font-style: normal;
     transition-duration: 300ms;
@@ -33,7 +31,7 @@ h1:hover{
 p {
     margin: 0;
     font-weight: bold;
-    font-size: x-large;
+    font-size: large;
 }
 
 
@@ -58,7 +56,7 @@ p.navbar {
     justify-content: center; /* horizontal centering */
     height: 100%;
     margin: 0;
-    padding: 14px 16px;
+    padding: 10px 10px;
     color: white;
     text-align: center;
     text-decoration: none;
@@ -99,16 +97,16 @@ p.navbar_selected:hover{
 
 .boxes_row {
     display: flex;
-    gap: 16px;
+    gap: 10px;
     align-items: flex-start;
 }
 
 div.settings {
     display: flex;
     align-items: center; /* Vertically centers the text with the input */
-    gap: 100px;           /* Adds space between the text and the input */
+    gap: 70px;           /* Adds space between the text and the input */
     color: white;
-    margin: 20px;
+    margin: 15px;
     transition-duration: 300ms;
 }
 
@@ -117,16 +115,16 @@ div.settings:hover {
 }
 
 div.settings_textinput input {
-    height:50px;
-    font-size:14pt;
+    height:35px;
+    font-size:10pt;
     border: 5px solid #8D6A92;
     background: #AB89B1;
     transition-duration: 300ms;
 }
 
 div.settings_textinput textarea {
-    height:50px;
-    font-size:14pt;
+    height:35px;
+    font-size:10pt;
     border: 5px solid #8D6A92;
     background: #AB89B1;
     transition-duration: 50ms;
@@ -146,7 +144,24 @@ div.settings_textinput textarea:focus {
 
 
 div.settings_checkbox input {
-    zoom: 2;
+    zoom: 1.5;
+}
+
+button {
+    margin: 10px;
+    height:80px;
+    width:300px;
+    font-size:14pt;
+    border: 5px solid #8D6A92;
+    background: #AB89B1;
+    border-radius: 30px;
+    transition-duration: 300ms;
+}
+
+button:hover {
+    border: 5px solid #AB89B1;
+    background: #E5BCEB;
+    outline: 0;
 }
 
 
